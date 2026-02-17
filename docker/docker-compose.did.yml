@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-node-red:
+    build: ..
+    image: dcentral-node-red:latest
+    container_name: dcentral-node-red-did
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
